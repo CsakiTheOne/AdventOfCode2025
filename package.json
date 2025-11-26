@@ -1,23 +1,23 @@
 {
-  "name": "adventofcode2025",
-  "version": "1.0.0",
-  "description": "",
-  "keywords": [
-    "aoc"
-  ],
-  "homepage": "https://github.com/CsakiTheOne/AdventOfCode2025#readme",
-  "bugs": {
-    "url": "https://github.com/CsakiTheOne/AdventOfCode2025/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/CsakiTheOne/AdventOfCode2025.git"
-  },
-  "license": "ISC",
-  "author": "CsakiTheOne",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+	"name": "adventofcode2025",
+	"private": true,
+	"version": "0.0.1",
+	"type": "module",
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^7.0.0",
+		"@sveltejs/kit": "^2.48.5",
+		"@sveltejs/vite-plugin-svelte": "^6.2.1",
+		"svelte": "^5.43.8",
+		"svelte-check": "^4.3.4",
+		"typescript": "^5.9.3",
+		"vite": "^7.2.2"
+	}
 }
